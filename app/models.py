@@ -45,11 +45,7 @@ PARAMS_BY_TYPE = {
 
 
 def validate_params(task_type: TaskType, params: dict) -> BaseModel:
-    """Validate a raw params dict against the model for its task type.
-
-    Raises pydantic.ValidationError if it doesn't match. The create
-    endpoint catches that and turns it into a 422 response.
-    """
+    
     model = PARAMS_BY_TYPE[task_type]
     return model(**params)
 

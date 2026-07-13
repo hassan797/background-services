@@ -38,9 +38,7 @@ HANDLERS = {
 
 
 def get_handler(task_type: TaskType):
-    """Look up the handler for a task type.
-
-    task_type comes off a validated job so it should always be here, but
+    """ task_type comes off a validated job so it should always be here, but
     we raise a clear error just in case a new type gets added to the enum
     without a matching handler.
     """
